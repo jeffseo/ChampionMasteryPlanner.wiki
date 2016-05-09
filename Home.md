@@ -1,13 +1,13 @@
-**ChampionMasteryPlanner** is a web application designed to display relevant champion mastery information for summoners. The site helps you schedule ahead how many games needs to be played for a given champion to achieve a desired mastery points. 
+**ChampionMasteryPlanner** is a web application designed to display relevant champion mastery information for summoners. The site helps you schedule ahead how many games are needed to be played for a given champion to achieve a desired mastery points. 
 
 ***
 
-Jump to: [Framework](#Framework) - [About us](#About us)
+Jump to: [Installation](#Installation) - [Framework](#Framework) - [About us](#About us)
+
+## Installation
 
 ## Framework
-
-hello
+The Champion Mastery Planner web app is built using the Django framework. Given that we were both familiar with Python, we chose to utilize Django since it is a collection of Python libs that allows developers to quickly and efficiently create a quality Web application. Through research, we quickly learned that Django was suitable for both front end and backend development. For front end, Django helps with data selection, formatting and display. It features URL management and a tempting language. For backend, Django supports ORM which lets developers manipulate data source with ease, forms to process user input and validate data, and tons of other tools. For other back end tasks Django did not provide us with, it was simple enough to create our own features through Python.
 
 ## About us
-
-hellos
+We are two aspiring developers participating in the [2016 Riot API Contest](https://developer.riotgames.com/discussion/announcements/show/eoq3tZd1)
