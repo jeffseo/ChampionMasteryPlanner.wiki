@@ -1,1 +1,1 @@
-Welcome to the ChampionMasteryPlanner wiki!
+# Welcome to the ChampionMasteryPlanner wiki!
