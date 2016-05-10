@@ -2,7 +2,7 @@
 
 ***
 
-Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methdology) - [About us](#about-us)
+Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [About us](#about-us)
 
 ## Installation
 1. Install python (2.7.11)
