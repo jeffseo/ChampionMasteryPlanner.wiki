@@ -4,7 +4,7 @@ This web application provides for the user an easy way to view any relevant cham
 
 ***
 
-Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [About us](#about-us)
+Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [Lessons](#lessons) - [About us](#about-us)
 
 ## Installation
 1. Install python (2.7.11)
@@ -30,6 +30,10 @@ Note 2: For the pages that state "X number of games required", we assumed that e
 
 ## Problems and Solutions
 1.  **Same origin policy:** Initially, our project consisted of a single html page and resources(css/js). We created all our functions related to Riot API calls within Javascript and sent requests using XMLHttpRequest. Although it worked through Safari (Mac OSX), we realized that on other browsers, it hit an issue known as the same origin policy. To our understanding, this issue occurs when requests are sent directly from the browser. To fix, we learned that what we required was a backend server to send requests, manipulate the response data, and output to a html page. This lead us to investigate potential frameworks to develop our web application. Fortunately, since we both knew Python, we chose Django as the framework and imported all API Function calls created in Javascript into Python.
+
+## Lessons learned
+1. Web development practices
+2. Application program interface (API): Through this contest, I gained a better understanding of how to use API calls and the proper web framework to support it.
 
 ## About us
 This project was created as a submission in the [2016 Riot API Contest](https://developer.riotgames.com/discussion/announcements/show/eoq3tZd1). Currently, we are two aspiring student developers hoping to gain a foothold into the tech sector.
