@@ -41,5 +41,13 @@ The list of tools we used include:
 * Web Development Framework: Django, HTML, CSS
 * Version control system: Git (Github)
 
+## Future Development Opportunities
+* Implement a database to store champion mastery points per player. From this we can implement:
+* * Champion mastery point leaderboard for each champion
+* Add feature to compare your mastery points with a friend
+* Add ability to share to social medias
+* Accomodate future champion mastery levels 6 & 7
+
+
 ## About us
 This project was created as a submission in the [2016 Riot API Contest](https://developer.riotgames.com/discussion/announcements/show/eoq3tZd1). Currently, we are two aspiring student developers hoping to gain a foothold into the tech sector.
