@@ -4,7 +4,7 @@ This web application provides for the user an easy way to view any relevant cham
 
 ***
 
-Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [Lessons Learned](#lessons-learned) - [About us](#about-us)
+Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [Lessons Learned](#lessons-learned) - [Tools](#tools) - [About us](#about-us)
 
 ## Installation
 1. Install python (2.7.11)
@@ -34,6 +34,12 @@ Note 2: For the pages that state "X number of games required", we assumed that e
 ## Lessons learned
 1. Web development practices
 2. Application program interface (API): Through this contest, I gained a better understanding of how to use API calls and the proper web framework to support it.
+
+## Tools
+The list of tools we used include:
+* Programming/Scripting Language: Python, Javascript
+* Web Development Framework: Django, HTML, CSS
+* Version control system: Git (Github)
 
 ## About us
 This project was created as a submission in the [2016 Riot API Contest](https://developer.riotgames.com/discussion/announcements/show/eoq3tZd1). Currently, we are two aspiring student developers hoping to gain a foothold into the tech sector.
