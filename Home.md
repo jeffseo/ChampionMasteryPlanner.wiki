@@ -2,7 +2,7 @@
 
 ***
 
-Jump to: [Installation](#Installation) - [Framework](#Framework) - [About us](#About us)
+Jump to: [Installation](#installation) - [Framework](#framework) - [About us](#about-us)
 
 ## Installation
 1. Install python (2.7.11)
