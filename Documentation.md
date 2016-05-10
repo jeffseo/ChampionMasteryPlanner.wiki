@@ -37,10 +37,10 @@ Note 2: For the pages that state "X number of games required", we assumed that e
 3. **Individual Champion Hextech Shows Wrong Value:** On each champion page, we listed whether or not a hextech box was available for that champion. The Riot API call for individual champion mastery information (/championmastery/location/{platformId}/player/{playerId}/champion/{championId}) shows the wrong value for chestGranted. We had to use the function that returned ALL champions and look for the champion in question to find the correct chestGranted value. 
 
 ## Riot API
-To incorporate Riot API with our web app, we developed a class object called RiotAPI which includes functions for each different API calls we needed for the app. We initialize the object with a region and a Riot API Key. We stored a multitude of URLs as constants which are used as request strings to Riot's API server. We also utilized python module Requests, which allows the process of sending and receiving requests to servers simpler. From the response, we parse the JSON object and grab the data we need.
+To incorporate Riot API with our web app, we developed a python class object called RiotAPI.py which includes functions for each different API call we needed for the app. We initialize the object with a region and a Riot API Key. We stored a multitude of URLs as constants which are used as request strings to Riot's API server. We also utilized python module Requests, which allows the process of sending and receiving requests to servers simpler. From the response, we parse the JSON object and grab the data we need.
 
 ## Lessons learned
-1. Web development practices
+1. Web development practices (html, css, javascript)
 2. Application program interface (API): Through this contest, we gained a better understanding of how to use API calls and the proper web framework to support it.
 
 ## Tools
