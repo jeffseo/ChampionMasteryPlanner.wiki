@@ -27,7 +27,10 @@ The major question that appeared was "How do we know how many Champion Mastery P
 It also appeared that point gain is linearly dependent on duration of the game. Thus, we created two linear regression models (see ChampMasteryData.xlsx): one for wins and one for losses. For each model, we plotted point gain against duration of game and fitted a line. The two lines became our models for Champion Mastery point gain.
 
 Note: Due to time constraints, we were unable to obtain a large dataset to better mimic the true formula for champion mastery point gain. Our models are a rough estimate, at best. In the future, we would like to continue collecting data to increase the accuracy of our model.
+
 Note 2: For the pages that state "X number of games required", we assumed that each game would last for 35 minutes.
+
+!![alt tag](https://github.com/jfseo/ChampionMasteryPlanner/blob/master/images/winloss.png)
 
 ## Problems and Solutions
 1.  **Same origin policy:** Initially, our project consisted of a single html page and resources(CSS/JS). We created all our functions related to Riot API calls within Javascript and sent requests using XMLHttpRequest. Although it worked through Safari (Mac OSX), we realized that on other browsers, it hit an issue known as the same origin policy. To our understanding, this issue occurs when requests are sent directly from the browser. To fix, we learned that what we required was a backend server to send requests, manipulate the response data, and output to a html page. This lead us to investigate potential frameworks to develop our web application. Fortunately, since we both knew Python, we chose Django as the framework and imported all API Function calls created in Javascript into Python.
