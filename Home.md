@@ -1,4 +1,6 @@
-**ChampionMasteryPlanner** is a web application designed to display relevant champion mastery information for summoners. The site helps one pre-plan and schedule the number of games required to be played, for a given champion, to achieve a desired mastery point goal or mastery level goal.
+**ChampionMasteryPlanner** is a web application designed to display relevant champion mastery information for summoners. The site helps one pre-plan and schedule the number of games required to be played, for a given champion, to achieve his or her desired mastery point goal or mastery level goal.
+
+This web application provides for the user an easy way to view any relevant champion mastery point information for all champions. Our tools easily allow the user to get a better sense of the time required to achieve a certain mastery level from their current progress, which would have previously been harder to calculate.
 
 ***
 
@@ -24,6 +26,7 @@ The major question that appeared was "How do we know how many Champion Mastery P
 It also appeared that point gain is linearly dependent on duration of the game. Thus, we created two linear regression models (see ChampMasteryData.xlsx): one for wins and one for losses. For each model, we plotted point gain against duration of game and fitted a line. The two lines became our models for Champion Mastery point gain.
 
 Note: Due to time constraints, we were unable to obtain a large dataset to better mimic the true formula for champion mastery point gain. Our models are a rough estimate, at best. In the future, we would like to continue collecting data to increase the accuracy of our model.
+Note 2: For the pages that state "X number of games required", we assumed that each game would last for 35 minutes.
 
 ## About us
 This project was created as a submission in the [2016 Riot API Contest](https://developer.riotgames.com/discussion/announcements/show/eoq3tZd1). Currently, we are two aspiring student developers hoping to gain a foothold into the tech sector (what?).
