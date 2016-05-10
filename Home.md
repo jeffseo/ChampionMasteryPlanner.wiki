@@ -4,7 +4,7 @@
 
 Jump to: [Installation](#Installation) - [Framework](#Framework) - [About us](#About us)
 
-## Installation (Development)
+## Installation
 1. Install python (2.7.11)
 2. Install the python modules:
   * Django (1.9.6)
