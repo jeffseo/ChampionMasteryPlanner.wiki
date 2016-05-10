@@ -4,7 +4,7 @@ This web application provides for the user an easy way to view any relevant cham
 
 ***
 
-Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [Lessons Learned](#lessons-learned) - [Tools](#tools) - [About us](#about-us)
+Jump to: [Installation](#installation) - [Framework](#framework) - [Formula Methodology](#methodology) - [Problems and Solutions](#problems-and-solutions) - [Lessons Learned](#lessons-learned) - [Tools](#tools) - [Future Development Opportunities](#future-development-opportunities) - [About us](#about-us)
 
 ## Installation
 1. Install python (2.7.11)
