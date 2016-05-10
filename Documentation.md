@@ -43,7 +43,7 @@ The list of tools we used include:
 
 ## Future Development Opportunities
 * Implement a database to store champion mastery points per player. From this we can implement:
-* * Champion mastery point leaderboard for each champion
+  * Champion mastery point leaderboard for each champion
 * Add feature to compare your mastery points with a friend
 * Add ability to share to social medias
 * Accomodate future champion mastery levels 6 & 7
